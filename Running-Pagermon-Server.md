@@ -57,8 +57,8 @@ pm2 save
 7. Login to the website
    * If you have a web browser on the device you're running Pagermon from, you can use `localhost:3000` or use `ifconfig` in the terminal to identify the IP address, and use the IP address in place of _localhost_ (eg: `192.168.1.100:3000`)
    * The default credentials are username: `admin` with password: `changeme`
-9. Go to the Admin panel and update the admin password (or create yourself a new account!)
-10. You will also need to generate at least 1 API Key for use in the Client (regardless of where the client is hosted). _Make sure you **save** in the bottom right corner when you update!_
+8. Go to the Admin panel and update the admin password (or create yourself a new account!)
+9. You will also need to generate at least 1 API Key for use in the Client (regardless of where the client is hosted). _Make sure you **save** in the bottom right corner when you update!_
 
 ## Set PM2 to run at start up
 Using the `sudo pm2 startup` may not correctly set PM2 to start, so if you find that it's not auto-starting after a restart, run it without `sudo`
@@ -67,7 +67,7 @@ Using the `sudo pm2 startup` may not correctly set PM2 to start, so if you find 
 pm2 startup
 ```
 
-3. Once this is run, it may give you a script that looks a bit like this that you need to run
+2. Once this is run, it may give you a script that looks a bit like this that you need to run
 ```
 sudo env PATH=$PATH:/usr/bin /usr/lib/node_modules/pm2/bin/pm2 startup systemd -u pi --hp /home/pi
 ```
