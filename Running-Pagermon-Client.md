@@ -6,14 +6,9 @@ cd ~/pagermon/client/ &&\
 cp config/default.json config/config.json 
 ```
 2. Edit config.json with your favorite editor.
-   * Update the default API Key with the API created during the Server setup. If you don't have one, go to the Settings page of the Server and create an API key. _Make sure you save!_
-   * Set the hostname (`localhost` or a URL).
-     * URLs such as `www.github.com` as acceptable here, as well as `localhost`, a computer name, or IP address
-     * Be sure to use HTTP / HTPPS as appropriate and include the port number as needed
-       * `http://127.0.0.1:3000` or `localhost:3000` or `https://www.pagercom.com` (if using default URL port) or `https://www.pagermon.com:3000` (if using port forwarding)
-   * Set an identifier. When logged in to the Server (or the _Hide Source_ setting is not enabled) this will be the identifier of the source of the decoded messages
-   * If you haven't already, update your reader.sh file accordingly and save 
-     * See [Reader.sh settings](https://github.com/bullseye555/pagermon/wiki/Running-Pagermon-Client#readersh-settings)
+  * See [config.json settings](https://github.com/bullseye555/pagermon/wiki/Running-Pagermon-Client#configjson-settings) for more details
+2a. If you haven't already, update your reader.sh file accordingly and save 
+   * See [Reader.sh settings](https://github.com/bullseye555/pagermon/wiki/Running-Pagermon-Client#readersh-settings) for more details
 3. Install the Client NPM dependencies
 ```
 npm install -e NODE_OPTIONS='--max-old-space-size=2048'
@@ -46,6 +41,59 @@ pm2 save
 ```
 sudo pm2 startup
 ```
+
+## Config.json settings
+The default `config.json` looks like this:
+```
+{
+  "apikey": "changeme",
+  "hostname": "http://127.0.0.1:3000",
+  "identifier": "TEST",
+  "sendFunctionCode": false,
+  "useTimestamp": true,
+  "EAS": {
+    "excludeEvents": [],
+    "includeFIPS": [],
+    "addressAddType": true
+  }
+}
+```
+### General config.json options
+**apikey:**  
+  * This is the API key generated on the Pagermon Server http://serverip/admin/settings
+
+**hostname:** 
+  * The host name or IP of the Pagermon server. If you run Pagermon Server and Client on same device then you can put this as `http://127.0.0.1:3000` or `localhost:3000`. URLs such as `www.pagermon.com` are acceptable here as well
+  * Be sure to use HTTP / HTPPS as appropriate and include the port number as needed
+  * Valid options include: 
+    * `http://127.0.0.1:3000`
+    * `localhost:3000` 
+    * `https://www.pagermon.com` (if using default URL port) 
+    * `https://www.pagermon.com:3000` (if using port forwarding)
+
+**identifier:** 
+  * This will show up in the source column on the server web page good for when you have multiple sources and want to know which one the pager message is coming from
+
+**sendFunctionCode:** 
+  * This will append the function code to the address of the message.
+  * Valid options are **true** or **false**
+
+**useTimestamp:** 
+  * This will use the time in the message.
+  * Valid options are **true** or **false**
+
+#### EAS Options
+**excludeEvents:** 
+  * Allows a list of [Events](https://github.com/MaxwellDPS/jsame#event-codes) to exclude. 
+  * EG `["RWT","RMT","SVA"]`
+
+**includeFIPS:** 
+  * Allows you to filter on a list of FIPS to alert on.
+  * EG `["031109", "031000"]`
+
+**addressAddType:** 
+  * Will append the event code to the address so `KOAX-WXR` would become KOAX-WXR-W for `ZCZC-WXR-TOR-031109+0015-3650000-KOAX/NWS -`
+  * Valid options are **true** or **false**
 
 ## Reader.sh settings
 This is what the call that runs the reader looks like
