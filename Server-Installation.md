@@ -84,7 +84,7 @@ rm node_modules.tar.gz
 cp $HOME/pagermon/server/process-default.json $HOME/pagermon/server/process.json
 ```
 
-   * Open the file using your favourite editor - for the purposes of this guide we will use nano.
+   * Open the file using your favourite editor - for the purposes of this guide we have used nano.
 ```
 nano $HOME/pagermon/server/process.json
 ```
