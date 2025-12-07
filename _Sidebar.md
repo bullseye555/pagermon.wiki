@@ -1,0 +1,42 @@
+* [Home](https://github.com/pagermon/pagermon/wiki)
+* [[Server Installation]]
+  * [Prerequisites](https://github.com/pagermon/pagermon/wiki/Server-Installation#prerequisites)
+  * [Recommended](https://github.com/pagermon/pagermon/wiki/Server-Installation#recommended)
+  * [Installing Prerequisites](https://github.com/pagermon/pagermon/wiki/Server-Installation#installing-prerequisites)
+  * [Installing Pagermon Server](https://github.com/pagermon/pagermon/wiki/Server-Installation#installing-pagermon-server)
+  * [Tutorial - Ubuntu,Nginx,PM2,Let's Encrypt](https://github.com/pagermon/pagermon/wiki/Tutorial---Production-Ready-Ubuntu,-PM2,-Nginx-Reverse-Proxy,-Let's-Encrypt-SSL,-Pagermon-server)
+* [[Running Pagermon Server]]
+  * [Stand Alone](https://github.com/pagermon/pagermon/wiki/Running-Pagermon-Server#stand-alone)
+  * [Using PM2](https://github.com/pagermon/pagermon/wiki/Running-Pagermon-Server#pm2)
+* [[Client Installation]]
+  * [Installing Client](https://github.com/pagermon/pagermon/wiki/Client-Installation#installing-pagermon-client)
+  * [Configuring Pagermon Client](https://github.com/pagermon/pagermon/wiki/Client-Installation#configuring-pagermon-client)
+* [[Running Pagermon Client]]
+* [[Accessing Pagermon]]
+* [PagermonPi Image](https://github.com/pagermon/pagermon/wiki/PagermonPi-Image-For-Raspberry-Pi)
+* [[Plugins]]
+  * [Discord](https://github.com/pagermon/pagermon/wiki/Plugins#discord-notifications)
+    * [Create Account](https://github.com/pagermon/pagermon/wiki/Plugins#discord-account)
+    * [Webhook API](https://github.com/pagermon/pagermon/wiki/Plugins#discord-webhooks)
+  * [Filter](https://github.com/pagermon/pagermon/wiki/Plugins#filter)
+  * [Gotify](https://github.com/pagermon/pagermon/wiki/Plugins#gotify-notifications)
+  * [MessageRepeat](https://github.com/pagermon/pagermon/wiki/Plugins#messagerepeat-plugin)
+  * [Microsoft Teams](https://github.com/pagermon/pagermon/wiki/Plugins#microsoftteams-notifications)
+  * [Pushover](https://github.com/pagermon/pagermon/wiki/Plugins#pushover-notifications)
+    * [Create Account](https://github.com/pagermon/pagermon/wiki/Plugins#pushover-account)
+    * [API Key](https://github.com/pagermon/pagermon/wiki/Plugins#pushover-api-key)
+  * [RegexReplace](https://github.com/pagermon/pagermon/wiki/Plugins#regexreplace-plugin)
+  * [SMTP](https://github.com/pagermon/pagermon/wiki/Plugins#smtp-notifications)
+  * [Slack](https://github.com/pagermon/pagermon/wiki/Plugins#slack-notifications)
+  * [Telegram](https://github.com/pagermon/pagermon/wiki/Plugins#telegram-notifications)
+    * [Create Account](https://github.com/pagermon/pagermon/wiki/Plugins#telegram-account)
+    * [API Key](https://github.com/pagermon/pagermon/wiki/Plugins#telegram-bot-api-key)
+    * [Chat ID](https://github.com/pagermon/pagermon/wiki/Plugins#telegram-channelgroupuser-chat-id)
+  * [Template](https://github.com/pagermon/pagermon/wiki/Plugins#template-plugin)
+  * [Twitter](https://github.com/pagermon/pagermon/wiki/Plugins#twitter-notifications)
+  * [Shell Script](https://github.com/pagermon/pagermon/wiki/Plugins#shell-script)
+* [[Advanced Users]]
+  * [HTTPS (SSL) Proxy](https://github.com/pagermon/pagermon/wiki/Advanced-Users#https-ssl-proxy)
+    * [Nginx](https://github.com/pagermon/pagermon/wiki/Advanced-Users#nginx-proxy)
+    * [Apache](https://github.com/pagermon/pagermon/wiki/Advanced-Users#apache-proxy)
+  * [MySQL Setup](https://github.com/pagermon/pagermon/wiki/Advanced-Users##switching-to-mysql-database)
