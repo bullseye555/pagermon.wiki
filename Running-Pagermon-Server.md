@@ -73,4 +73,5 @@ sudo env PATH=$PATH:/usr/bin /usr/lib/node_modules/pm2/bin/pm2 startup systemd -
 ```
 
 The _pi_ will be replaced with your login username for Linux
+
 3. Copy it, and then run it
