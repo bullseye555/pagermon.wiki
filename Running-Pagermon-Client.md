@@ -10,7 +10,7 @@ cp config/default.json config/config.json
    * Set the hostname (`localhost` or a URL).
      * URLs such as `www.github.com` as acceptable here, as well as `localhost`, a computer name, or IP address
      * Be sure to use HTTP / HTPPS as appropriate and include the port number as needed
-       * `http://127.0.0.1:3000` or `localhost:3000` or `https://www.pagercom.com` (if using default URL port) or `https://www.pagermon.com:3000' (if using port forwarding)
+       * `http://127.0.0.1:3000` or `localhost:3000` or `https://www.pagercom.com` (if using default URL port) or `https://www.pagermon.com:3000` (if using port forwarding)
    * Set an identifier. When logged in to the Server (or the _Hide Source_ setting is not enabled) this will be the identifier of the source of the decoded messages
    * If you haven't already, update your reader.sh file accordingly and save 
      * See [Reader.sh settings]()
