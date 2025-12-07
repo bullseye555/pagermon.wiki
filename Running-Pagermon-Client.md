@@ -112,9 +112,20 @@ rtl_fm -d 0 -E dc -F 0 -A fast -f 148.5875M -s22050 - | multimon-ng -q -b1 -c -a
 ### multimon-ng
 For more detail on multimon-ng options, use `multimon-ng -h` in your terminal
 
-`multimon-ng -q -b1 -c -a POCSAG512 -f alpha -t raw` takes the raw output from rtl_fm and decodes it before sending it to _reader.js_
+`multimon-ng -q -b1 -c -a POCSAG512 -f alpha -t raw /dev/stdin` takes the raw output from rtl_fm and decodes it before sending it to _reader.js_
 
-Use `-a` to add different modulation types. eg: `-a POCSAG512 -a POCSAG1200 -a POCSAG2400` to decode POGSAG512, 1200, and 2400
+##### POCSAG
+  Single POCSAG
+> multimon-ng -q -b1 -c -a POCSAG512 -f alpha -t raw /dev/stdin
+
+  Multiple POCSAG
+> multimon-ng -q -b1 -c -a POCSAG1200 -a POCSAG2400 -a POCSAG512 -f alpha -t raw /dev/stdin
+
+##### FLEX
+>  multimon-ng -a FLEX -t raw /dev/stdin
+
+##### EAS
+> multimon-ng -a EAS -t raw /dev/stdin
 
 ## Set PM2 to run at start up
 Using the `sudo pm2 startup` may not correctly set PM2 to start, so if you find that it's not auto-starting after a restart, run it without `sudo`
