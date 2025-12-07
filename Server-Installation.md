@@ -7,7 +7,7 @@ These programs/libraries are required for Pagermon Server to work - these will b
 * [PM2](http://pm2.keymetrics.io/) - Advanced Node.js Process Manager
 * [sqlite3](www.sqlite.org) - Flat File Database Engine
 * [Git Client](https://git-scm.com/) - Github.com client for getting source code
-* Terminal Editor eg. Nano or Vi/Vim - this guide will reference Nano, which is pre-installed
+* Terminal Editor eg. Nano or Vi/Vim
 
 ## PagerMon Server install 
 > [!NOTE]
