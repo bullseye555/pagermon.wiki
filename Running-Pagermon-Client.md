@@ -13,7 +13,7 @@ cp config/default.json config/config.json
        * `http://127.0.0.1:3000` or `localhost:3000` or `https://www.pagercom.com` (if using default URL port) or `https://www.pagermon.com:3000` (if using port forwarding)
    * Set an identifier. When logged in to the Server (or the _Hide Source_ setting is not enabled) this will be the identifier of the source of the decoded messages
    * If you haven't already, update your reader.sh file accordingly and save 
-     * See [Reader.sh settings]()
+     * See [Reader.sh settings](https://github.com/bullseye555/pagermon/wiki/Running-Pagermon-Client#readersh-settings)
 3. Install the Client NPM dependencies
 ```
 npm install -e NODE_OPTIONS='--max-old-space-size=2048'
