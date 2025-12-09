@@ -1,7 +1,8 @@
-#### Manual build
+# Docker build
 
 You can use image already built for you or you can build it yourself:
 
+## Prebuilt 
 ``` bash
 # For PC
 docker build -t pagermon/pagermon .
@@ -10,7 +11,7 @@ docker build -t pagermon/pagermon .
 docker build -t pagermon/pagermon:latest-armhf -f Dockerfile.armhf .
 ```
 
-#### Running
+## Manual Build
 
 ``` bash
 docker create \
@@ -58,7 +59,7 @@ docker-compose up
 docker-compose up -d
 ```
 
-#### Parameters
+# Parameters
 
 |Parameter|Function|
 |:-------:|:-------|
